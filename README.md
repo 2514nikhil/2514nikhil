@@ -13,7 +13,10 @@ Computer Science student passionate about turning ideas into interactive experie
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=2514nikhil&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=2514nikhil&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<a href="https://github.com/Priteshsolanki12"> <div align=center>
+  ![](https://github-trophies.vercel.app/?username=2514nikhil&theme=discord&no-frame=true&no-bg=true&margin-w=4)
+  </div>
+</a><br>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
